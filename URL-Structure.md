@@ -1,6 +1,6 @@
 ## hsg2
 
-The structure of the current site (circa June 2015)
+The structure of the current site (circa June 2015), drawn from `/db/cms/apps/site-structure/data/history.state.gov`.  Please also note that we maintain a set of lists of "retired URLs" with redirects to current URLs; these can be found at `/db/cms/apps/site-structure/retired-urls`.
 
 * /about/
   * contact-us
