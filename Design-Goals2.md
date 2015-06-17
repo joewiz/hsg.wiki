@@ -47,3 +47,4 @@ use this page to capture ideas for shaping the design of hsg3
 * humanstxt.org
 * better HTML <head> metadata & microdata - to facilitate display of search snippets in google, facebook
 * apply Google PageSpeed tips: https://developers.google.com/speed/docs/insights/EnableCompression
+* multiple repositories to ease access to individual datasets, apps
