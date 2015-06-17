@@ -1,5 +1,7 @@
 ## hsg2
 
+The structure of the current site (circa June 2015)
+
 * /about/
   * contact-us
   * faq/
@@ -109,7 +111,12 @@
     * {conference xml basename}
   * recent-publications
 
-## Planned additions
+## Proposed changes/additions to hsg3
+
+Principles:
+
+* make as many datasets as possible browsable using RESTful principles
+* avoid the overloading, overnesting of url spaces; flatten where possible
 
 ### gsh (places?)
 
@@ -158,4 +165,3 @@
   * (frus, ps/sp style guide)
 * /history-mailbox/
 * /policy-studies-archive/
-* 
