@@ -1,3 +1,5 @@
+use this page to capture ideas for shaping the design of hsg3
+
 * responsive design with Bootstrap 3 CSS framework
 * sitewide tags, tag-centric site organization, cross-site linking of related resources
 * access to source tei
