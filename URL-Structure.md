@@ -111,6 +111,21 @@ The structure of the current site (circa June 2015), drawn from `/db/cms/apps/si
     * {conference xml basename}
   * recent-publications
 
+Also, `controller.xql` adds direct handling for certain services/files:
+
+* robots.txt
+* opensearch.xml
+* /services/
+  * memory
+  * log
+  * volumes
+  * snapshot
+  * volume-ids
+  * volume-images
+  * check-state-id
+  * check-person-id
+  * twitter
+
 ## Proposed changes/additions to hsg3
 
 Principles:
