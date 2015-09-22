@@ -2,12 +2,14 @@
 
 ### datasets
 
-- pocom
+√ indicates there is a git repo for the data
+
+- pocom √
 - travels
 - visits
 - presidents
-- people
-- places (renamed from gsh)
+- people √
+- places (renamed from gsh) √
     - territories
     - locales
     - posts
@@ -19,7 +21,7 @@
 
 ### publications
 
-- frus
+- frus √
     - volumes
     - metadata
     - schema
