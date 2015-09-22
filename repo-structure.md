@@ -1,0 +1,110 @@
+## data repos
+
+### datasets
+
+- pocom
+- travels
+- visits
+- presidents
+- people
+- places (renamed from gsh)
+    - territories
+    - locales
+    - posts
+- consular cards
+- social-media
+- tags
+    - taxonomy.xml
+    - resources
+
+### publications
+
+- frus
+    - volumes
+    - metadata
+    - schema
+    - code-tables
+- frus-history
+- frus-history-documents
+- buildings
+- conferences
+- recognitions and relations
+- frus150-blog
+- milestones
+- secretary-bios
+- serial-set
+- short-history
+- views-from-the-embassy
+
+### other
+
+- about (contact, hac, faq, the-historian)
+- homepage announcements (features, topics)
+- gallery (southeast asia conference)
+- HTML text
+    - section landing pages
+- s3-resources
+
+## app repos
+
+- history.state.gov
+    - modules/
+        - frus
+        - dates
+        - aws
+        - cache
+
+## library package repos
+
+- dates
+- tei-simple-pm
+- oauth
+- twitter-client
+- tumblr-client
+
+# github.state.gov repos
+
+## data repos
+
+- frus (new volumes under way)
+- guides (frus style guide, policy studies style guide, technical style guide)
+- history-mailbox
+- policy-studies
+- reagan-diaries
+
+# others?
+
+- faqs
+- keywords
+- oxygen-project
+
+# adapt/preserve to be able to reproduce current materials
+
+- epub
+- xslfo
+
+# to ditch
+
+- audit
+- authentication
+- authorization
+- cache
+- code-tables
+- coffee-club
+- glossary
+- ix-advisor
+- login
+- monitors
+- places
+- publisher-catch
+- release
+- rich-text-editor
+- security-roles
+- site-search
+- site-structure
+- svn-logs
+- tei-annotator
+- template
+- unit-tests
+- user
+- whitelist
