@@ -3,6 +3,8 @@
 - hsg-shell: https://github.com/eXistSolutions/hsg-shell
 - tei-simple-pm: http://exist-db.org/exist/apps/public-repo/packages/tei-simple.html
 - frus: https://github.com/HistoryAtState/frus/releases
+- pocom: https://github.com/HistoryAtState/pocom/releases
+- gsh: https://github.com/joewiz/gsh/releases
 - (all other data and code packages)
 
 ## scenarios
