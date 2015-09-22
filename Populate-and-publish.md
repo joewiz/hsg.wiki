@@ -15,6 +15,7 @@
 - standing up a new system (be it production or development)
 - updating an already set-up system
 - pushing changes from an editing/development system to production/repo/others
+- editing and publishing edited content via CMS (web-based content management system hosted on password-protected portion of public facing server)
 
 ### approaches to use case 1 (installation)
 
@@ -44,3 +45,16 @@
 - editor has an updated file/branch ready to publish
     - merge branch to production branch on git repo
     - this triggers post-commit hook to push newly updated file(s) or complete xars to public-repo
+
+### approaches to use case 4 (editing data in CMS)
+
+- user sees a typo, wants to correct it
+    - user logs into CMS
+    - user selects content to edit, makes edits (asks colleague/supervisor to review, so wants to stage edit)
+    - user approves edit for release on public site (immediate vs. scheduled)
+- (how does this release happen?)
+
+## open questions
+
+- which of these approaches to each use case make the most sense?
+- what other factors need to be considered?
