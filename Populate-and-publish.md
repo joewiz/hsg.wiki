@@ -1,0 +1,46 @@
+## packages
+
+- hsg-shell
+- tei-simple-pm
+- frus
+- (all other data and code packages)
+
+## scenarios
+
+- production (the public facing server)
+- development (10+ individual editors and developers running copies of public facing code with their own local changes)
+
+## use cases
+
+- standing up a new system (be it production or development)
+- updating an already set-up system
+- pushing changes from an editing/development system to production/repo/others
+
+### approaches to use case 1 (installation)
+
+- download .xars to disk, place in autodeploy directory, upload
+- download .xars to db, install via script
+    https://github.com/HistoryAtState/frus/releases/tag/v0.1.0
+    https://github.com/HistoryAtState/frus/releases/download/v0.1.0/frus-0.1.xar
+    repo:install-and-deploy-from-db('/db/apps/public-repo/public/frus-0.1.xar')
+- host a public-repo, install all apps via dashboard
+
+### approaches to use case 2 (updates)
+
+- assuming updates are posted to github
+    - post-commit hook (post to remote server instruction that update is available to be fetched)
+    - this assumes the remote server is on to receive the POST
+    - which is a good assumption for production, but not for development systems
+    - dev systems can fetch repos, build from git
+- assuming a public-repo, the public-repo can fetch updates via Git post commit hooks
+    - prod and dev systems can subscribe to public repo via RSS
+
+### approaches to use case 3 (pushing local work)
+
+- editor wants to work on a draft branch
+    - check out draft branch
+    - make edits
+    - commit, even push to draft branch locally or remote
+- editor has an updated file/branch ready to publish
+    - merge branch to production branch on git repo
+    - this triggers post-commit hook to push newly updated file(s) or complete xars to public-repo
