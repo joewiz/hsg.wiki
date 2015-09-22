@@ -9,6 +9,7 @@
 
 - production (the public facing server)
 - development (10+ individual editors and developers running copies of public facing code with their own local changes)
+- web-based editing (non-technical users making edits to content via web interface, aka CMS)
 
 ## use cases
 
