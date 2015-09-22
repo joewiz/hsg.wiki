@@ -5,7 +5,7 @@
 - frus: https://github.com/HistoryAtState/frus/releases
 - pocom: https://github.com/HistoryAtState/pocom/releases
 - gsh: https://github.com/joewiz/gsh/releases
-- (all other data and code packages)
+- (all other data and code packages - see [[Repo structure]])
 
 ## scenarios
 
