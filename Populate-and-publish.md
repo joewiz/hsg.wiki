@@ -1,8 +1,8 @@
 ## packages
 
-- hsg-shell
-- tei-simple-pm
-- frus
+- hsg-shell: https://github.com/eXistSolutions/hsg-shell
+- tei-simple-pm: http://exist-db.org/exist/apps/public-repo/packages/tei-simple.html
+- frus: https://github.com/HistoryAtState/frus/releases
 - (all other data and code packages)
 
 ## scenarios
