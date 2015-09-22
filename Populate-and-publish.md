@@ -20,7 +20,7 @@
 
 ### approaches to use case 1 (installation)
 
-- download .xars to disk, place in autodeploy directory, upload
+- download .xars to disk, place in autodeploy directory, installed upon startup
 - download .xars to db, install via script
     https://github.com/HistoryAtState/frus/releases/tag/v0.1.0
     https://github.com/HistoryAtState/frus/releases/download/v0.1.0/frus-0.1.xar
