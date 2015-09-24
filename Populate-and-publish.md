@@ -1,3 +1,11 @@
+## current focus
+
+- we want to be sure that when we go live, the server can sustain the new load
+- so let's begin to make use of test server
+- the test server should receive POST commit hook notice of push to development branch, fetch changes, and autodeploy commits to the test server
+- new commit should build a new xar and redploy the app
+- ideally would also fire jenkins test suite, give us a report about speeds, etc.
+
 ## packages
 
 - hsg-shell: https://github.com/eXistSolutions/hsg-shell
