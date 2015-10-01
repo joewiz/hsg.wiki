@@ -5,9 +5,8 @@
 √ indicates there is a git repo for the data
 
 - pocom √
-- travels
-- visits
-- presidents
+- travels (includes presidents) √
+- visits √
 - people √
 - places (renamed from gsh) √
     - territories
