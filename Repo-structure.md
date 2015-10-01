@@ -3,6 +3,7 @@
 ### datasets
 
 √ indicates there is a git repo for the data
+† indicates the data has been pulled in as HTML pages
 
 - pocom √
 - travels (includes presidents) √
@@ -36,14 +37,16 @@
 - serial-set
 - short-history
 - views-from-the-embassy
+- hac
+- faq
 
 ### other
 
-- about (contact, hac, faq, the-historian)
+- about (contact, the-historian) †
 - homepage announcements (features, topics)
 - gallery (southeast asia conference)
 - HTML text
-    - section landing pages
+    - section landing pages †
 - s3-resources
 
 ## app repos
