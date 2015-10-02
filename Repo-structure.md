@@ -1,9 +1,11 @@
 ## data repos
 
-### datasets
+#### legend
 
-√ indicates there is a git repo for the data
-† indicates the data has been pulled in as HTML pages
+- √ indicates there is a git repo for the data 
+- † indicates the data has been pulled in as HTML pages
+
+### datasets
 
 - pocom √
 - travels (includes presidents) √
