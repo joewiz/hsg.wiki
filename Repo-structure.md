@@ -32,7 +32,7 @@
 - frus-history-documents
 - buildings
 - conferences
-- recognitions and relations
+- recognitions and relations √
 - frus150-blog
 - milestones
 - secretary-bios
