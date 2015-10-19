@@ -34,7 +34,7 @@
 - conferences
 - recognitions and relations √
 - frus150-blog
-- milestones
+- milestones √
 - secretary-bios
 - serial-set
 - short-history
