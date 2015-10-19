@@ -31,7 +31,7 @@
 - frus-history
 - frus-history-documents
 - buildings
-- conferences
+- conferences √
 - recognitions and relations √
 - frus150-blog
 - milestones √
@@ -49,7 +49,7 @@
 - gallery (southeast asia conference)
 - HTML text
     - section landing pages †
-- s3-resources
+- s3-resources √
 
 ## app repos
 
