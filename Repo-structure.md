@@ -33,16 +33,16 @@
     - documents
     - events
     - monograph
-- buildings
+- buildings √
 - conferences √
 - recognitions and relations √
 - milestones √
 - secretary-bios
-- serial-set
-- short-history
-- views-from-the-embassy
+- serial-set √
+- short-history √
+- views-from-the-embassy √
 - hac
-- faq
+- faq √
 
 ### other
 
