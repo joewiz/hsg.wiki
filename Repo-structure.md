@@ -41,7 +41,7 @@
 - serial-set √
 - short-history √
 - views-from-the-embassy √
-- hac
+- hac √
 - faq √
 
 ### other
