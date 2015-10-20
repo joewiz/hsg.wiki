@@ -28,12 +28,14 @@
     - metadata
     - schema
     - code-tables
-- frus-history
-- frus-history-documents
+- frus-history √
+    - articles
+    - documents
+    - events
+    - monograph
 - buildings
 - conferences √
 - recognitions and relations √
-- frus150-blog
 - milestones √
 - secretary-bios
 - serial-set
