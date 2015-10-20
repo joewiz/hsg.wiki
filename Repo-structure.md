@@ -52,6 +52,10 @@
 - HTML text
     - section landing pages †
 - s3-resources √
+- rss/atom feeds
+    - latest 10 frus volumes
+    - frus sesqui feed
+    - opds api
 
 ## app repos
 
