@@ -17,7 +17,7 @@
     - posts
 - consular cards
 - social-media
-- tags
+- tags √
     - taxonomy.xml
     - resources
 
