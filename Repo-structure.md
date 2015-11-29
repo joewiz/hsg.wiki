@@ -12,14 +12,16 @@
 - visits √
 - people √
 - places (renamed from gsh) √
-    - territories
-    - locales
-    - posts
+    - territories √
+    - locales √
+    - posts √
 - consular cards
 - social-media
+    - twitter
+    - tumblr √
 - tags √
-    - taxonomy.xml
-    - resources
+    - taxonomy.xml √
+    - resources √
 
 ### publications
 
