@@ -17,8 +17,8 @@
     - posts √
 - consular cards
 - social-media
-    - twitter
-    - tumblr √
+    - twitter √
+    - tumblr
 - tags √
     - taxonomy.xml √
     - resources √
