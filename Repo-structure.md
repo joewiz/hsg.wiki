@@ -18,7 +18,7 @@
 - consular cards
 - social-media
     - twitter √
-    - tumblr
+    - tumblr √
 - tags √
     - taxonomy.xml √
     - resources √
@@ -49,7 +49,7 @@
 ### other
 
 - about (contact, the-historian) †
-- homepage announcements (features, topics)
+- homepage announcements (features, topics) √
 - gallery (southeast asia conference)
 - HTML text
     - section landing pages †
