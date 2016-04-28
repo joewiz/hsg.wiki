@@ -39,7 +39,7 @@
 - conferences √
 - recognitions and relations √
 - milestones √
-- secretary-bios
+- secretary-bios √
 - serial-set √
 - short-history √
 - views-from-the-embassy √
