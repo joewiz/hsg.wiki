@@ -59,3 +59,4 @@ use this page to capture ideas for shaping the design of hsg3
 * better HTML <head> metadata & microdata - to facilitate display of search snippets in google, facebook
 * apply Google PageSpeed tips: https://developers.google.com/speed/docs/insights/EnableCompression
 * multiple repositories to ease access to individual datasets, apps
+* allow analytics on static downloads: pdf, ebook, etc. (see https://www.washingtonpost.com/news/wonk/wp/2014/05/08/the-solutions-to-all-our-problems-may-be-buried-in-pdfs-that-nobody-reads/)
